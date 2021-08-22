@@ -4,9 +4,9 @@ Details about the Highlands Redux 1.16.5 Immersive Portals DataPack.
 ### Installation:
 
 Put HighlandsRedux_ImmersivePortals_DP.zip inside of the "datapacks" folder
-inside of your World folder. 
+inside of your world folder. 
 
-Worlds will be inside the "saves" folder for the Client and directly in the server root for Servers.
+Worlds will be inside the "saves" folder for the Client, and directly in the server root for Servers.
 
 
 ### Portals:
