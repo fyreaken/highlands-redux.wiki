@@ -44,7 +44,7 @@ Requires Diamond ![](https://github.com/fyreaken/highlands-redux/raw/main/Highla
 
 Requires Diamond ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/diamond.PNG)  item be used to light the portal, similar to a flint & steel. This kind of portal is shapeless.
 
-Any kind of Flower from base Minecraft can be used, not just the Blue flower shown in the pictures.
+Any kind of Flower from base minecraft can be used, not just the blue flower shown above.
 
 Alternatively, a Gold Block ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/goldblock.PNG)  item can be used instead of a Diamond. Granting access to the Skylight Forest, a more chaotic and broken version of the Twilight Forest.
 
