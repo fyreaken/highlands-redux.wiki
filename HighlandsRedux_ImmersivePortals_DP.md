@@ -16,6 +16,10 @@ Worlds will be inside the "saves" folder for the Client, and directly in the ser
 
 ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/coalblocks.PNG)
 
+Place down 4 Coal Block like the above within 100 blocks of a portal to prevent
+
+nether portal corruption from spreading.
+
 ## Atum 2:
 
 ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/atumportal.PNG)
