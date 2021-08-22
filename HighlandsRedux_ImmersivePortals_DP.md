@@ -12,7 +12,7 @@ Worlds will be inside the "saves" folder for the Client, and directly in the ser
 
 [HighlandsRedux_ImmersivePortals_DP.zip](https://github.com/fyreaken/highlands-redux/releases/download/1.16.5-2.0/HighlandsRedux_ImmersivePortals_DP.zip)
 
-### Preventing Portal Corruption Spread:
+### Preventing Portal Corruption:
 
 ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/coalblocks.PNG)
 
