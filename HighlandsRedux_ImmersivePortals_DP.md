@@ -1,0 +1,28 @@
+Details about the Highlands Redux 1.16.5 Immersive Portals DataPack.
+
+Installation:
+
+Put HighlandsRedux_ImmersivePortals_DP.zip inside of the "datapacks" folder
+inside of your World folder. Worlds will be inside the "saves" folder for
+the Client and directly in the server root for Servers.
+
+
+Portals:
+
+
+Atum 2:
+
+To access the Atum 2 Dimension create a portal like this:
+
+![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/atumportal.PNG)
+
+Requires Scarab ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/scarab.PNG) item to be thrown into the water.
+
+or like this:
+
+![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/atumportalshapeless.PNG)
+
+Ratlantis:
+
+
+Twilight Forest:
