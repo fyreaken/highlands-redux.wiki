@@ -1,5 +1,5 @@
 
-This Datapack adds compatibility between Immersive Portals and the portals of dimension mods Highlands Redux 1.16.5 uses.
+This Datapack adds compatibility between Immersive Portals and the dimension mods Highlands Redux 1.16.5 uses.
 
 
 ### Installation:
