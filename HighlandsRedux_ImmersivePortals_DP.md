@@ -24,6 +24,8 @@ or like this:
 
 ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/atumportalshapeless.PNG)
 
+Requires Scarab ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/scarab.PNG)  item be right clicked onto the portal.
+
 
 ## Ratlantis:
 
