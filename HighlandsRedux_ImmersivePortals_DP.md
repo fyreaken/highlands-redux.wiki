@@ -14,13 +14,9 @@ Worlds will be inside the "saves" folder for the Client, and directly in the ser
 
 ## Atum 2:
 
-To access the Atum 2 Dimension create a portal like this:
-
 ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/atumportal.PNG)
 
 Requires Scarab ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/scarab.PNG)  item to be thrown into the water.
-
-or like this:
 
 ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/atumportalshapeless.PNG)
 
