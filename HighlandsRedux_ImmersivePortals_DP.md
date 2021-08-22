@@ -14,7 +14,7 @@ Worlds will be inside the "saves" folder for the Client, and directly in the ser
 
 
 
-### Portals:
+# Portals:
 
 
 ## Atum 2:
