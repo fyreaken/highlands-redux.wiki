@@ -48,7 +48,7 @@ Any kind of Flower from base minecraft can be used, not just the blue flower sho
 
 
 
+
 Alternatively, a Gold Block ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/goldblock.PNG)  item can be used instead of a Diamond,
 
 Granting access to the Skylight Forest, a more chaotic and broken version of the Twilight Forest.
-
