@@ -16,7 +16,7 @@ Worlds will be inside the "saves" folder for the Client, and directly in the ser
 
 ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/atumportal.PNG)
 
-Requires Scarab ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/scarab.PNG)  item to be thrown into the water.
+Requires Scarab ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/scarab.PNG)  item be thrown into the water.
 
 ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/atumportalshapeless.PNG)
 
@@ -24,6 +24,14 @@ Requires Scarab ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlan
 
 
 ## Ratlantis:
+
+![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/ratlantisportal.PNG)
+
+Requires Chunky Cheese Token ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/cheesetoken.PNG)  item be thrown into the water.
+
+![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/ratlantisportalshapeless.PNG)
+
+Requires Chunky Cheese Token ![](https://github.com/fyreaken/highlands-redux/raw/main/Highlands%20Redux%20-%201.16.5/images/cheesetoken.PNG)  item be used to light the portal, similar to a flint & steel. This kind of portal is shapeless.
 
 
 ## Twilight Forest:
